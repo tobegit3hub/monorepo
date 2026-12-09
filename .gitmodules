@@ -1,0 +1,12 @@
+[submodule "dev-endtoend"]
+	path = dev-endtoend
+	url = https://github.com/tobegit3hub/dev-endtoend.git
+[submodule "maas-101"]
+	path = maas-101
+	url = https://github.com/tobegit3hub/maas-101.git
+[submodule "dinosaur-rabbit-game"]
+	path = dinosaur-rabbit-game
+	url = https://github.com/tobegit3hub/dinosaur-rabbit-game.git
+[submodule "rt-agent"]
+	path = rt-agent
+	url = https://github.com/tobegit3hub/rt-agent.git
